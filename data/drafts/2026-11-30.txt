@@ -1,0 +1,89 @@
+🗞️ AI Daily — 2026-11-30
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *UK says cyberattack on welfare department was ‘AI-enabled’* (TechCrunch)
+British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a "serious incident."
+https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/
+
+2. *New AI-driven chemistry discovery points the way to ‘alien science’* (TechCrunch)
+Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.
+https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+
+3. *Google backtracks on controversial AI training policy* (TechCrunch)
+The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
+https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+
+4. *Nvidia tightens chip controls with new hires and tracking requirements* (TechCrunch)
+"We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.
+https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+
+5. *I love my Kindle. I hate Amazon. Can I switch to Kobo?* (TechCrunch)
+After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.
+https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/
+
+6. *Anthropic delays its next AI model as Amodei calls for laws to slow the frontier* (TechCrunch)
+Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.
+https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+
+7. *Most adults would rather quit social media than comply with digital ID age checks* (TechCrunch)
+A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.
+https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/
+
+8. *Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia* (TechCrunch)
+Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
+https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/
+
+9. *Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard* (TechCrunch)
+Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.
+https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/
+
+10. *Apple strikes deals with news publishers to make Siri AI more useful* (TechCrunch)
+As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.
+https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+
+11. *This startup uses AI to predict building and bridge collapses from space* (TechCrunch)
+Caelus Space uses AI and satellite images to detect tiny structural shifts.
+https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/
+
+12. *Next-gen CPU startup Nuvacore hits $2.2B valuation* (TechCrunch)
+The eight-month-old startup raised a $200 million Series A led by Coatue.
+https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/
+
+13. *Google to roll out SMS verification to resolve automated account locks* (TechCrunch)
+Google said it is expanding SMS-based verification to resolve automated account suspensions.
+https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/
+
+14. *Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google* (TechCrunch)
+AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.
+https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+
+15. *India’s Astrobase raises $75M to build SpaceX-style reusable rockets* (TechCrunch)
+The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
+https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+
+16. *From smart contact lenses to smart bandages, tech is getting closer to the human body* (TechCrunch)
+Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
+https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+
+17. *Whatever you do with AI, don’t use it to secretly record your dates* (TechCrunch)
+A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+
+18. *Is the newsletter business slowing down?* (TechCrunch)
+Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.
+https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/
+
+19. *SpaceX denies that Starlink was used by Iranian military against U.S.* (TechCrunch)
+Sounds like SpaceX CEO Elon Musk was not happy when he found out.
+https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+
+20. *Trump-backed crypto token takes another dive* (TechCrunch)
+The WLFI token has fallen more than 90% from its all-time high.
+https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *Encryption may be AI's next math target* (The Rundown AI)
+PLUS: Let Claude check and fix your code before it ships
+https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target
