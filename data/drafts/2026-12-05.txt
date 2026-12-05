@@ -1,0 +1,39 @@
+🗞️ AI Daily — 2026-12-05
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *8 more iPhone Duo apps that put its foldable screen to good use* (TechCrunch)
+With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
+https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
+
+2. *In new SEC filing, Nvidia faults its own bosses as Huang probe continues* (TechCrunch)
+Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
+https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+
+3. *OpenAI’s annualized revenue reportedly hovers at $50B* (TechCrunch)
+Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
+https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+
+4. *Yo is back to remind us of a time when the internet was fun* (TechCrunch)
+Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
+https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
+
+5. *TSMC adds $100B to Arizona factory because everyone is thirsty for chips* (TechCrunch)
+You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
+https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+
+6. *OpenAI is restricting its independent evaluators, Apollo Research exec says* (TechCrunch)
+OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
+https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+7. *India gives global startup investors a clearer tax playbook after Tiger Global setback* (TechCrunch)
+Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
+https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/
+
+8. *Jensen Huang’s testimony has made Nvidia’s mess a lot bigger* (TechCrunch)
+Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.
+https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+
+9. *No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)* (TechCrunch)
+The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.
+https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/
