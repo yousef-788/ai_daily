@@ -1,0 +1,81 @@
+🗞️ AI Daily — 2026-12-08
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed* (TechCrunch)
+The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+
+2. *Google’s Nano Banana 3 adds layers to take on pro image editing* (TechCrunch)
+The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+
+3. *A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem* (TechCrunch)
+Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.
+https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+
+4. *Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity* (TechCrunch)
+Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
+https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/
+
+5. *Nori launches an AI agent to help families manage their everyday lives* (TechCrunch)
+SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
+https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
+
+6. *Nvidia keeps finding out about chip diversion from journalists* (TechCrunch)
+Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
+https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
+
+7. *Roblox brings its AI game creation tool Build to the US* (TechCrunch)
+Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.
+https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+
+8. *The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work* (TechCrunch)
+The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.
+https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+
+9. *TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices* (TechCrunch)
+The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.
+https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/
+
+10. *Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million* (TechCrunch)
+Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi...
+https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
+
+11. *The Commodore Callback is the coolest and most functional flip phone* (TechCrunch)
+Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.
+https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/
+
+12. *Inco AI wants to speed up AI inference using, you guessed it, AI agents* (TechCrunch)
+Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to...
+https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/
+
+13. *Move over lithium-ion. Thermal batteries are heating up.* (TechCrunch)
+EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.
+https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/
+
+14. *Instinct and DoorDash team up for agent-led deliveries* (TechCrunch)
+Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
+https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+
+15. *Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’* (TechCrunch)
+In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.
+https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+
+16. *Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up* (TechCrunch)
+DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.
+https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+
+17. *Suno wants to redefine what counts as AI-generated music with new label* (TechCrunch)
+The new label doesn't indicate that there was no or minimal use of AI in the creation process.
+https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+
+18. *Meet the quantum diamond microscope — it could soon peer inside your brain* (TechCrunch)
+Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.
+https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *Real-time AI avatar has a Shaq-sized moment* (The Rundown AI)
+PLUS: Go from photo to flowchart with AI
+https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment
