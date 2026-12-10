@@ -1,0 +1,89 @@
+🗞️ AI Daily — 2026-12-10
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims* (TechCrunch)
+The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.
+https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/
+
+2. *Here is Jensen Huang’s plan to stop Nvidia chip diversion* (TechCrunch)
+The embattled Nvidia CEO testified in Congress for the third time this month.
+https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+
+3. *Google engineer resigns over ‘reckless pace of AI development’* (TechCrunch)
+After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
+https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+
+4. *AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise* (TechCrunch)
+Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne...
+https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/
+
+5. *FBI data breach exposed personal information of 100,000 people, lawmaker says* (TechCrunch)
+Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.
+https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/
+
+6. *Allstate’s website is down again, while agents complain of continued outages* (TechCrunch)
+Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.
+https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/
+
+7. *Gemini in Chrome can now automatically apply saved AI skills* (TechCrunch)
+You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.
+https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+
+8. *Google updates its shopping protocol to let users buy directly from YouTube ads* (TechCrunch)
+Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.
+https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/
+
+9. *Instinct brings its AI agent to Google Messages with RCS support* (TechCrunch)
+The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.
+https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
+
+10. *Meta adds paid plan to Edits with more storage and higher AI limits* (TechCrunch)
+Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.
+https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/
+
+11. *Muse now integrates with Adobe, HubSpot, and more business platforms* (TechCrunch)
+Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.
+https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/
+
+12. *Sunflower’s AI email app is designed to make your inbox a calmer place* (TechCrunch)
+With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.
+https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/
+
+13. *Nscale’s Anthropic data center on hold as Nvidia’s austerity bites* (TechCrunch)
+Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.
+https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+
+14. *Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers* (TechCrunch)
+Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.
+https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/
+
+15. *Government immigration systems around the world exposed millions of people’s passports and travel data* (TechCrunch)
+A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
+https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/
+
+16. *Palantir alums hit $1.35B valuation betting on what AI coding tools miss* (TechCrunch)
+Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.
+https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+
+17. *Uber launches EV charging features to get more drivers to go electric* (TechCrunch)
+The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.
+https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/
+
+18. *Nothing plans to be more than a challenger in AI wearables, says Carl Pei* (TechCrunch)
+Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
+https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/
+
+19. *Nvidia just issued a slew of new warnings about problems with its business* (TechCrunch)
+Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
+https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+
+20. *Former product chief at X launches trust infrastructure startup called Foil* (TechCrunch)
+A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.
+https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *OpenAI tries to settle the AI water debate* (The Rundown AI)
+PLUS: Talk to AI instead of typing
+https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate
