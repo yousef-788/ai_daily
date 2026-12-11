@@ -1,0 +1,57 @@
+🗞️ AI Daily — 2026-12-11
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *SpaceX is building a 64-foot wall around its data center. Will it stop complaints?* (TechCrunch)
+SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+
+2. *Anthropic co-founder Tom Brown is giving kids a piece of the AI boom* (TechCrunch)
+Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+
+3. *Threads gets its own version of Instagram’s ‘Close Friends’* (TechCrunch)
+Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
+
+4. *SpaceX-inspired heat pump startup raises $320M to cool data centers* (TechCrunch)
+Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
+https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+
+5. *Sex, drugs, and security clearances: The trouble with nationalizing AI* (TechCrunch)
+U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough...
+https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+
+6. *Jensen Huang had another bad day in Congress* (TechCrunch)
+"I don't know if it's criminal activity or just incredible neglience," Rep. Pat Fallon told reporters. "It's just nothing good."
+https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+
+7. *AI agent Instinct rolls out its own app ahead of WhatsApp removal* (TechCrunch)
+Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
+https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+
+8. *Ex-special forces founders raise $24.5M to bring military tactics to disasters* (TechCrunch)
+Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
+https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/
+
+9. *Nvidia’s stock gives back its Huang bump entirely* (TechCrunch)
+Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+
+10. *It shouldn’t be this easy to launch an online smear campaign* (TechCrunch)
+The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.
+https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+
+11. *StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4* (TechCrunch)
+On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.
+https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
+
+12. *Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman* (TechCrunch)
+This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.
+https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *Anthropic's Dario Amodei is TIME's Person of the Year* (The Rundown AI)
+PLUS: Research a topic and turn it into a deck with AI
+https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year
