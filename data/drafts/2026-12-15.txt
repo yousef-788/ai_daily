@@ -1,0 +1,73 @@
+🗞️ AI Daily — 2026-12-15
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out* (TechCrunch)
+Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+
+2. *Kodiak AI makes the leap to commercial driverless trucking on public highways* (TechCrunch)
+A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.
+https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
+
+3. *Perplexity raises at $35B valuation with participation from Nvidia* (TechCrunch)
+Perplexity's pivot to enterprise AI is working.
+https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+
+4. *OpenAI’s Skydive offers high-speed voice-controlled computer use* (TechCrunch)
+Skydive allows you to control your computer by speaking to OpenAI's models directly.
+https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+
+5. *Apple says Siri Recap and Live Rewind won’t ship with its latest software update* (TechCrunch)
+Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
+https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/
+
+6. *ClickHouse raises $500M at $25B valuation from Goldman Sachs* (TechCrunch)
+With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.
+https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/
+
+7. *Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise* (TechCrunch)
+Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
+https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
+
+8. *Disney+ will soon include TikTok videos from fans and creators* (TechCrunch)
+The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.
+https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/
+
+9. *Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams* (TechCrunch)
+Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.
+https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/
+
+10. *Kara raises $8.2M to cool AI chips with lab-grown diamonds* (TechCrunch)
+Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.
+https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+
+11. *Google’s new Gemini agent takes on Muse and Instinct* (TechCrunch)
+Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
+https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+
+12. *Vay is bringing its remotely driven cars to robotaxi country* (TechCrunch)
+The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.
+https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/
+
+13. *A fresh wave of AI-led hacks hit dozens of US government websites* (TechCrunch)
+A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.
+https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+
+14. *This iPhone app re-creates the iPod — and turns the Duo into an iTunes library* (TechCrunch)
+PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.
+https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/
+
+15. *In 2027, Apple could launch smart glasses and so many iPhones* (TechCrunch)
+Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
+https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
+
+16. *There’s more to the AI Viking slop that’s circulating on the internet* (TechCrunch)
+These videos echo Viking-inspired imagery that lingers around far-right political movements.
+https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *OpenAI wins back the crowd* (The Rundown AI)
+PLUS: Answer emails with AI that knows your business
+https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd
