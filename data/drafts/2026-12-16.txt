@@ -1,0 +1,89 @@
+🗞️ AI Daily — 2026-12-16
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Three former Sequoia investors raise $335M to make 20 bets on Indian founders* (TechCrunch)
+The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.
+https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
+
+2. *Cash cow? Halter’s smart collars now have it valued at $5.3B* (TechCrunch)
+Investors have fled agtech for years, but they're apparently still happy to bet on the cow.
+https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
+
+3. *Allstate finally admits massive tech outage was caused by AI-driven cyberattacks* (TechCrunch)
+The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
+https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+
+4. *Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation* (TechCrunch)
+Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
+https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+
+5. *Nvidia is latest to challenge Jev with its first open weight decision model* (TechCrunch)
+While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
+https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+
+6. *A new kind of cyberattack is targeting coding agents* (TechCrunch)
+The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
+https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+
+7. *Will a cuter robot get physical AI into homes faster?* (TechCrunch)
+Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
+https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+
+8. *AI agents are running into a busywork problem* (TechCrunch)
+AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
+https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+
+9. *Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog* (TechCrunch)
+The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.
+https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/
+
+10. *As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund* (TechCrunch)
+The fund will value Stripe at $159 billion.
+https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/
+
+11. *Tesla gets green light to sell its assisted-driving software across the EU* (TechCrunch)
+The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.
+https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/
+
+12. *GM’s CEO succession plans are being shaped by AI, autonomy, and robotics* (TechCrunch)
+Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
+https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/
+
+13. *Apple expands the App Store’s business model by letting devs offer group subscriptions* (TechCrunch)
+Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
+https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/
+
+14. *Nvidia reportedly pauses AI chip shipments to China* (TechCrunch)
+Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
+https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+
+15. *Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays* (TechCrunch)
+The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.
+https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/
+
+16. *MetLife confirms data breach after November cyberattack* (TechCrunch)
+The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.
+https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
+
+17. *Freebuff raises $15M as it bets ads can pay for free AI tools* (TechCrunch)
+The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+
+18. *UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct* (TechCrunch)
+CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
+https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+
+19. *Claude now lets you create widgets on iOS and Android* (TechCrunch)
+The company says users can simply describe the widget to Claude, and it'll put one together for you.
+https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+
+20. *Neuralwatt says it can double inference capacity without new power plants — here’s how* (TechCrunch)
+Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.
+https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *OpenAI's Skydive runs your computer by voice* (The Rundown AI)
+PLUS: Turn job notes into invoices with AI
+https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice
