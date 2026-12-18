@@ -1,0 +1,89 @@
+🗞️ AI Daily — 2026-12-18
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Thinking Machines launches its real-time AI model in limited preview* (TechCrunch)
+After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+
+2. *India’s deep tech ambitions collide with its VCs’ risk appetite* (TechCrunch)
+Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
+
+3. *Tesla Cybercab crash in Texas comes amid robotaxi expansion* (TechCrunch)
+The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
+https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+
+4. *Grok offered suicide advice to a man who gambled away his savings, lawsuit says* (TechCrunch)
+The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+
+5. *VW spinoff Scout Motors will build an off-road Audi for the US market* (TechCrunch)
+The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
+https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/
+
+6. *Mercor acknowledges customers paused projects after security incident* (TechCrunch)
+The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+
+7. *Lutnick stands by embattled Nvidia CEO Jensen Huang* (TechCrunch)
+"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
+
+8. *Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China* (TechCrunch)
+Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
+https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+
+9. *Small pipes could be a big business—if Autofac can automate it* (TechCrunch)
+Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig int...
+https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/
+
+10. *Google Finance lands on iPhone with a dedicated iOS app* (TechCrunch)
+The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
+https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
+
+11. *Mistral takes aim at China’s open AI dominance with two new models* (TechCrunch)
+French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.
+https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+
+12. *Lovable now lets you vibe-code native iOS and Android apps* (TechCrunch)
+The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
+https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+
+13. *Meta’s Muse wants to be the voice of your app* (TechCrunch)
+The same model powering Muse's voice interactions is now available to developers.
+https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
+
+14. *Claude will now let you trigger tasks and write emails by voice* (TechCrunch)
+Claude can also now live translate a conversation with another person
+https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+
+15. *Nvidia’s board told to testify publicly about chip smuggling next year* (TechCrunch)
+Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.
+https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
+
+16. *Suno’s new Spin feature lets users remix AI music without writing prompts* (TechCrunch)
+With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.
+https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/
+
+17. *Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll* (TechCrunch)
+The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.
+https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/
+
+18. *Pocket says it has sold 600K devices as it preps to launch an agent for work automation* (TechCrunch)
+Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.
+https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/
+
+19. *Readwise Books launches its all-in-one alternative to Kindle and Goodreads* (TechCrunch)
+The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.
+https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/
+
+20. *Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer* (TechCrunch)
+Marathon Fusion is pivoting to become a "full-stack" fusion startup. But to get there, it'll need a profitable market for its devices.
+https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *Claude digs up biology’s hidden secrets* (The Rundown AI)
+PLUS: Get better AI drafts with five questions
+https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets
