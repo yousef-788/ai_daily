@@ -1,0 +1,39 @@
+🗞️ AI Daily — 2026-12-19
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Cybersecurity leaders are not alright* (TechCrunch)
+A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to...
+https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
+
+2. *What Colossal didn’t say about its dire wolves* (TechCrunch)
+The dire wolf story is coming apart.
+https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
+
+3. *a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse* (TechCrunch)
+Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
+https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+
+4. *Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates* (TechCrunch)
+In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
+
+5. *EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension* (TechCrunch)
+The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+
+6. *Anthropic wants to pace AI development. Wall Street is betting on acceleration.* (TechCrunch)
+Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode...
+https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+
+7. *TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt* (TechCrunch)
+In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
+https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
+
+8. *AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’* (TechCrunch)
+The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
+https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
+
+9. *OpenAI adds live video chat to ChatGPT* (TechCrunch)
+This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
+https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
