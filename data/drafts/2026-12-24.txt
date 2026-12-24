@@ -1,0 +1,27 @@
+🗞️ AI Daily — 2026-12-24
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’* (TechCrunch)
+"Models are now smarter than people in some important ways," Altman wrote in a post on X.
+https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+
+2. *Tesla delivers its first Cybercab to a private customer* (TechCrunch)
+The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle me...
+https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+
+3. *Inside Anthropic, AI agents run the show and humans try to catch up* (TechCrunch)
+Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e...
+https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+
+4. *Palo Alto Networks to acquire Terra Security to tackle AI security threats* (TechCrunch)
+Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
+https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+
+5. *Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off* (TechCrunch)
+AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
+https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+
+6. *Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side* (TechCrunch)
+The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.
+https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
