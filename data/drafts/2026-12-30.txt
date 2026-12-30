@@ -1,0 +1,45 @@
+🗞️ AI Daily — 2026-12-30
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture* (TechCrunch)
+If you think anything is private anymore, ask Alexandr Wang how his day is going.
+https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+
+2. *We dug, we pestered, we published: our favorite scoops of 2026* (TechCrunch)
+Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
+https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+
+3. *XPeng CEO says humanoid robots could become more profitable than its cars* (TechCrunch)
+XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+
+4. *SpaceX made Future Ventures’ investors a lot of money. Now they want more.* (TechCrunch)
+Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund...
+https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/
+
+5. *Why nuclear startups are supersizing their small modular reactors* (TechCrunch)
+Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plan...
+https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/
+
+6. *Nvidia’s biggest startup bets since 2023, from AI labs to robots* (TechCrunch)
+Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
+https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+
+7. *The 18 top logistics and industrial startups from Disrupt Startup Battlefield* (TechCrunch)
+Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note...
+https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
+
+8. *AI will get cheaper to use, and pricier to build, in 2027* (TechCrunch)
+AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place...
+https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+
+9. *The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield* (TechCrunch)
+While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees,...
+https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *Grading our 2026 AI predictions* (The Rundown AI)
+PLUS: Turn work notes into a year-end self-review with AI
+https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions
