@@ -1,0 +1,33 @@
+🗞️ AI Daily — 2026-12-31
+
+📰 أخبار الذكاء الاصطناعي
+
+1. *Is Kalshi stacked against the little guy?* (TechCrunch)
+Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
+https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+
+2. *The worst hacks, breaches, and cyberattacks of 2026* (TechCrunch)
+From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+
+3. *Geothermal promises to start reshaping the grid in 2027* (TechCrunch)
+Geothermal power made big strides in the past year, setting it up for a big 2027.
+https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/
+
+4. *Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare* (TechCrunch)
+While both have plenty to offer, there are differences that could make one a better fit than the other for you.
+https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
+
+5. *How to get the AI pop-ups in your Google Docs to go away* (TechCrunch)
+Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
+https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+
+6. *The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield* (TechCrunch)
+Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with...
+https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+
+🛠️ أدوات وتحديثات جديدة
+
+1. *The Rundown's 2026 year in review* (The Rundown AI)
+PLUS: Run a whole project with AI
+https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review
